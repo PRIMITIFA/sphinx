@@ -1263,7 +1263,7 @@ Options for smart quotes
 
 .. confval:: smartquotes_excludes
    :type: :code-py:`dict[str, list[str]]`
-   :default: :code-py:`{'languages': ['ja'], 'builders': ['man', 'text']}`
+   :default: :code-py:`{'languages': ['ja', 'zh_CN', 'zh_TW'], 'builders': ['man', 'text']}`
 
    Control when the Smart Quotes transform is disabled.
    Permitted keys are :code-py:`'builders'` and :code-py:`'languages'`, and
@@ -2789,7 +2789,7 @@ so the HTML options also apply where appropriate.
 
 .. confval:: epub_show_urls
    :type: :code-py:`'footnote' | 'no' | 'inline'`
-   :default: :code-py:`'footnote'`
+   :default: :code-py:`'inline'`
 
    Control how to display URL addresses.
    This is very useful for readers that have no other means
