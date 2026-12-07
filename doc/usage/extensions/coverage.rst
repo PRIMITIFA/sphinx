@@ -143,7 +143,7 @@ what the builder should check:
 
 .. confval:: coverage_statistics_to_stdout
    :type: :code-py:`bool`
-   :default: :code-py:`False`
+   :default: :code-py:`True`
 
    Print a tabular report of the coverage statistics to standard output.
 

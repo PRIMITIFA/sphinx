@@ -367,7 +367,7 @@ sure that "sphinx.ext.napoleon" is enabled in ``conf.py``:
 
 .. confval:: napoleon_include_special_with_doc
    :type: :code-py:`bool`
-   :default: :code-py:`True`
+   :default: :code-py:`False`
 
    True to include special members (like ``__membername__``) with
    docstrings in the documentation. False to fall back to Sphinx's
